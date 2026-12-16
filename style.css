@@ -256,6 +256,7 @@ section { position: relative; }
 .works__panel[data-cat="documentary"] { --cols: 2; --ar: 16 / 9; }
 .works__panel[data-cat="ads"]         { --cols: 3; --ar: 16 / 9; }
 .clip--wide { grid-column: 1 / -1; }
+.clip--short { grid-column: 1 / -1; justify-self: center; width: 100%; max-width: 320px; }
 
 /* --- окошко --- */
 .clip {
